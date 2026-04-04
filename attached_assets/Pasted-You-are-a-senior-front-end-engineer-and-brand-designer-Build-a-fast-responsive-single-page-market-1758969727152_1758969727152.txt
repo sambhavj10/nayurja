@@ -1,0 +1,114 @@
+You are a senior front-end engineer and brand designer. Build a fast, responsive, single-page marketing website for **Nayurja** (domain: [nayurja.com](http://nayurja.com/)), inspired by the clean layout and section flow of https://www.genxpv.com/ — BUT do not copy their code or text. 
+
+## Tech & Structure
+
+- One page: `index.html` (you may add `styles.css` and `app.js` or use Tailwind via CDN).
+- Mobile-first, responsive (≤360px up to 1440px+), WCAG AA contrast.
+- No frameworks other than Tailwind (OK) and vanilla JS.
+- Optimize Core Web Vitals: compressed images, `loading="lazy"`, minified CSS/JS, no blocking assets.
+- SEO ready: proper `<title>`, meta description, OpenGraph/Twitter tags, sitemap link, robots meta, canonical for `https://www.nayurja.com/`.
+- Add JSON-LD (Organization + Product for 3 product categories).
+
+## Brand & Visual
+
+- Logo: simple wordmark “NAYURJA”.
+- Palette: deep green (#0B6B53), teal (#12B4A6), charcoal (#0F172A), warm gray backgrounds; accents with soft gradients (teal→green). Keep it fresh/clean-energy.
+- Typeface: Inter (headings 700/800), Inter 400/500 for body.
+- Subtle motion (fade/slide) on hero CTAs and section entrances; prefers-reduced-motion respected.
+- Use high-quality, royalty-free placeholder photos/illustrations (solar panels, BESS containers, clean tech). Add descriptive alt text.
+
+## Navigation (sticky)
+
+- Left: logo; Right: anchors → Home, Products, Partners, About, Contact.
+- CTA button “Contact Sales”.
+
+## Hero (top)
+
+- Headline (H1):
+“One of the leading manufacturers helping transform India into a clean energy superpower.”
+- Subheadline: concise 1–2 lines on solar materials, power electronics, and battery energy storage systems for utility, C&I, and rooftop segments.
+- Primary CTA: “Explore Products” (scroll to Products)
+- Secondary CTA: “Contact Sales” (scroll to Contact)
+- Background: tasteful gradient or hero image (solar field + BESS); ensure contrast.
+
+## Trust/Stats strip
+
+- 3–4 small metrics/icons (e.g., “Made in India • Tier-1 supply partners • ISO-ready processes • Pan-India delivery”).
+
+## Products (3 tiles + detail accordions)
+
+Section title: “Products”
+Explain we serve module makers, EPCs, and O&M teams. Three product cards; each opens an accordion with bullets/specs.
+
+1. **Solar Encapsulants** — EVA, POE, EPE
+    - Bullets: High transmittance, PID resistance, UV durability, fast cure options.
+    - CTA: “Download datasheet” (placeholder link)
+2. **Solar Junction Boxes**
+    - Bullets: IP67/68 options, UL/TÜV ready variants, low contact resistance, high-temp cables.
+    - CTA: “Request catalogue”
+3. **Battery Energy Storage (BESS)**
+    - Bullets: Containerized 0.5–5 MWh blocks, PCS integration, EMS/SCADA, fire suppression compliance.
+    - CTA: “Get a proposal”
+
+Include product imagery: close-ups of panels/lamination film, junction boxes, and containerized BESS. All images lazy-loaded with descriptive alt text.
+
+## Image Gallery (light)
+
+A 3×2 responsive grid of photos (solar farms, rooftop arrays, BESS containers, control rooms). Captions optional.
+
+## Partners
+
+- Heading: “Our Partners”
+- Show two logo tiles:
+    - **Supercircle** (placeholder vector logo with text label “Supercircle”)
+    - **Jakson** (placeholder vector with text “Jakson”)
+- Ensure equal sizing, grayscale on default, color on hover.
+
+## About / Capabilities
+
+Short paragraph on manufacturing excellence in India, supply chain quality, testing, and certifications roadmap. Add a 4-column features list:
+
+- Materials R&D
+- Quality & Reliability
+- Rapid Prototyping
+- Pan-India Support
+
+## Bottom Hero (callout)
+
+Big centered line:
+**“Powering clean energy innovation through manufacturing excellence.”**
+Small subtext + CTA “Talk to us”.
+
+## Contact Form (functional UI; client-side validation)
+
+- Fields: Name (required), Company, Email (required, pattern), Phone (required, numeric/`tel`), Message (required, 240–1,000 chars).
+- One Submit button.
+- On submit: validate fields, show success toast “Thank you! Our team will get back within 1 business day.” For now, prevent default and `console.log` payload; include a TODO comment for integrating EmailJS, Formspree, or a simple Replit backend.
+- Include email and phone as clickable links in the footer as a fallback.
+
+## Footer
+
+- Left: © Nayurja • [nayurja.com](http://nayurja.com/)
+- Right: Links: Privacy • Terms • LinkedIn icon (placeholder)
+- Add address placeholder “India”.
+
+## Copy (use and refine)
+
+- Short benefits for each product. Keep tone confident, technical, and concise.
+- Avoid superlatives you can’t prove; keep it credible.
+
+## Accessibility & QA
+
+- Keyboard-navigable, focus rings visible.
+- aria-labels for icons, alt text for images, form inputs labeled with errors announced.
+- Lighthouse ≥ 95 on Performance/Accessibility/Best Practices/SEO.
+
+## Extras
+
+- Favicons (auto-generated), `manifest.json`.
+- Open Graph image (generated cover with brand name and tagline).
+- Smooth scrolling for anchor links.
+
+Deliverables:
+
+- `index.html`, optional `styles.css`, `app.js`. If using Tailwind CDN, include minimal inline components. Comment the code clearly so a non-dev founder can tweak text/images easily.
