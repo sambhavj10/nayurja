@@ -29,9 +29,9 @@ export default function Navigation() {
           <div 
             className="font-bold text-2xl text-primary cursor-pointer hover-elevate" 
             onClick={() => scrollToSection('#home')}
-            data-testid="logo-nayurja"
+            data-testid="logo-navurja"
           >
-            NAYURJA
+            NAVURJA
           </div>
 
           {/* Desktop Navigation */}

@@ -13,15 +13,15 @@ export default function Footer() {
               className="text-sm"
               data-testid="footer-copyright"
             >
-              © {currentYear} Nayurja
+              © {currentYear} Navurja
             </p>
             <span className="hidden md:inline text-gray-400">•</span>
-            <a 
-              href="https://www.nayurja.com"
+            <a
+              href="https://www.navurja.com"
               className="text-sm text-gray-300 hover:text-white transition-colors"
               data-testid="footer-website"
             >
-              nayurja.com
+              navurja.com
             </a>
             <span className="hidden md:inline text-gray-400">•</span>
             <p 
@@ -34,17 +34,8 @@ export default function Footer() {
 
           {/* Right side */}
           <div className="flex items-center space-x-6">
-            <a 
-              href="https://supercircle.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sm text-gray-300 hover:text-white transition-colors"
-              data-testid="footer-supercircle"
-            >
-              Part of SuperCircle Group
-            </a>
-            <a 
-              href="https://www.linkedin.com/company/arventa"
+            <a
+              href="https://www.linkedin.com/company/nayurja/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-300 hover:text-white transition-colors"

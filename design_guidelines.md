@@ -1,4 +1,4 @@
-# Nayurja Design Guidelines
+# Navurja Design Guidelines
 
 ## Design Approach
 **Reference-Based Approach**: Drawing inspiration from clean tech and manufacturing industry leaders while maintaining originality. Focus on professional credibility and technical expertise presentation.

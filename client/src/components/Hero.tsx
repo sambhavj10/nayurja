@@ -32,7 +32,7 @@ export default function Hero() {
           className="text-lg md:text-xl mb-8 text-gray-200 max-w-3xl mx-auto leading-relaxed"
           data-testid="hero-subheadline"
         >
-          Global-grade supplier of high-quality solar panel components such as encapsulants to PV module manufacturers
+          Global-grade supplier of top-quality solar encapsulant film (EPE/EVA/POE) to PV module manufacturers
         </p>
         
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
