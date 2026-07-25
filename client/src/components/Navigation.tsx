@@ -23,7 +23,7 @@ export default function Navigation() {
   };
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-white border-b border-border">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
@@ -32,7 +32,7 @@ export default function Navigation() {
             onClick={() => scrollToSection('#home')}
             data-testid="logo-navurja"
           >
-            <img src={logoImage} alt="Navurja" className="h-8 md:h-9 w-auto" />
+            <img src={logoImage} alt="Navurja" className="h-10 md:h-11 w-auto" />
           </div>
 
           {/* Desktop Navigation */}
