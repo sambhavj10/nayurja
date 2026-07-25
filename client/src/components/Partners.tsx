@@ -42,7 +42,7 @@ export default function Partners() {
               data-testid={`partner-${partner.id}`}
             >
               {/* Partner Logo */}
-              <div className={partner.size === 'large' ? "w-[512px] h-64 flex items-center justify-center p-4" : partner.size === 'medium' ? "w-96 h-48 flex items-center justify-center p-4" : "w-64 h-32 flex items-center justify-center p-4"}>
+              <div className={partner.size === 'large' ? "w-full max-w-[512px] h-40 sm:h-64 flex items-center justify-center p-4" : partner.size === 'medium' ? "w-full max-w-96 h-40 sm:h-48 flex items-center justify-center p-4" : "w-full max-w-64 h-32 flex items-center justify-center p-4"}>
                 <img
                   src={partner.logoUrl}
                   alt={`${partner.name} logo`}
