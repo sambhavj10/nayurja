@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Menu, X } from 'lucide-react';
+import logoImage from '@assets/navurja-logo.png';
 
 export default function Navigation() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -22,16 +23,16 @@ export default function Navigation() {
   };
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-white border-b border-border">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <div 
-            className="font-bold text-2xl text-primary cursor-pointer hover-elevate" 
+          <div
+            className="cursor-pointer hover-elevate"
             onClick={() => scrollToSection('#home')}
-            data-testid="logo-nayurja"
+            data-testid="logo-navurja"
           >
-            NAYURJA
+            <img src={logoImage} alt="Navurja" className="h-10 md:h-11 w-auto" />
           </div>
 
           {/* Desktop Navigation */}

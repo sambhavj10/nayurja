@@ -1,8 +1,8 @@
-# Nayurja Clean Energy Manufacturing Website
+# Navurja Clean Energy Manufacturing Website
 
 ## Overview
 
-Nayurja is a clean energy manufacturing company's marketing website built as a full-stack application. The project serves as a single-page marketing site showcasing solar encapsulants, junction boxes, and battery energy storage systems (BESS) for India's clean energy market. The application features a responsive marketing frontend with an integrated contact form system and admin dashboard for lead management.
+Navurja is a clean energy manufacturing company's marketing website built as a full-stack application. The project serves as a single-page marketing site showcasing solar encapsulants, junction boxes, and battery energy storage systems (BESS) for India's clean energy market. The application features a responsive marketing frontend with an integrated contact form system and admin dashboard for lead management.
 
 ## User Preferences
 

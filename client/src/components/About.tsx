@@ -43,7 +43,7 @@ export default function About() {
             className="text-lg text-muted-foreground max-w-4xl mx-auto leading-relaxed"
             data-testid="about-description"
           >
-            At Nayurja, our first phase of 3 GW capacity for EPE is close to booked out due to high demand. We are expanding to 10 GW capacity in our second phase. For a limited time only, we are offering strategic partners a booking of dedicated encapsulant lines for 1 GW or more, exclusively for your demand. Secure your supply chain today for consistent inventory and fixed encapsulant rates.
+            At Navurja, our first phase of 3 GW capacity for EPE is close to booked out due to high demand. We are expanding to 10 GW capacity in our second phase. For a limited time only, we are offering strategic partners a booking of dedicated encapsulant lines for 1 GW or more, exclusively for your demand. Secure your supply chain today for consistent inventory and fixed encapsulant rates.
           </p>
         </div>
 
